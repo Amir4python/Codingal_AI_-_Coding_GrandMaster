@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Personal Details Form</title>
+</head>
+
+<body>
+
+    <h1>Personal Details Form</h1>
+
+    <form>
+
+        <!-- Group 1: Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name">
+            <br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob">
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+
+        </fieldset>
+
+        <br>
+
+        <!-- Group 2: Contact Information -->
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone">
+            <br><br>
+
+            <label for="address">Address:</label>
+            <br>
+            <textarea id="address" name="address"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Group 3: Additional Information -->
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <label for="education">Education:</label>
+            <select id="education" name="education">
+                <option>School</option>
+                <option>Diploma</option>
+                <option>Graduate</option>
+                <option>Postgraduate</option>
+            </select>
+
+            <br><br>
+
+            Hobbies:
+            <input type="checkbox" name="hobby" value="Reading"> Reading
+            <input type="checkbox" name="hobby" value="Sports"> Sports
+            <input type="checkbox" name="hobby" value="Music"> Music
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+
+</html>
