@@ -1,0 +1,27 @@
+/*
+1) Style the footer background:
+   a) Target `footer`
+   b) Set a dark grey background using `background: #2b2b2b;`
+   c) Make footer full width using `width: 100%;`
+
+2) Add spacing inside the footer container:
+   a) Target `footer .container`
+   b) Set vertical padding using `padding: 22px 0 !important;`
+      - `!important` overrides Bootstrap padding if needed.
+
+3) Style the footer text:
+   a) Target `footer h5`
+   b) Remove default margin using `margin: 0;`
+   c) Set text size using `font-size: 14px;`
+   d) Set font weight using `font-weight: 500;`
+   e) Set muted grey color using `color: #8b8b8b;`
+
+4) Style the footer link:
+   a) Target `footer a`
+   b) Set link color to yellow using `color: #f2a900 !important;`
+   c) Remove underline using `text-decoration: none;`
+
+5) Add hover effect for the link:
+   a) Target `footer a:hover`
+   b) Show underline on hover using `text-decoration: underline;`
+*/

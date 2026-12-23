@@ -1,0 +1,51 @@
+<!--
+1) Start the HTML document with `<!DOCTYPE html>` and set language as English using `<html lang="en">`.
+
+2) Inside the `<head>` section:
+   a) Add `<meta charset="UTF-8" />` for character support.
+   b) Add `<meta name="viewport" content="width=device-width, initial-scale=1.0" />` for responsiveness.
+   c) Link Bootstrap CSS (v4.4.1) using the CDN.
+   d) Link your custom CSS file using `<link rel="stylesheet" href="style.css" />`.
+   e) Add Font Awesome script to use icons.
+   f) Link Google Fonts (Barlow Semi Condensed and Roboto Slab).
+   g) Set the page title using `<title>My Portfolio</title>`.
+
+3) Inside the `<body>` section, create an About section container:
+   a) Use `<div id="about" class="container about p-5">`
+      - `id="about"` helps navigation jump to this section.
+      - `container` centers content with Bootstrap.
+      - `about` is a custom class (for extra styling in CSS).
+      - `p-5` adds padding on all sides.
+
+4) Create a Bootstrap row:
+   a) Use `<div class="row">` to split content into two columns.
+
+5) Left column (image section):
+   a) Use `<div class="col-6">` to take half the width.
+   b) Add an image using `<img src="about_img.svg" class="img-fluid" />`
+      - `img-fluid` makes the image responsive.
+
+6) Right column (text section):
+   a) Use `<div class="col-6 pl-5 pt-5 pb-5 text-white">`
+      - `pl-5`, `pt-5`, `pb-5` add spacing.
+      - `text-white` makes text color white.
+
+7) Add headings in the text column:
+   a) `<h3 class="text-warning">About Codingal</h3>` (yellow heading)
+   b) `<h1 class="m-heading">A little bit about me</h1>` (custom heading style)
+
+8) Add the first paragraph describing Codingal:
+   a) Highlight important words using:
+      `<b class="text-warning"> ... </b>`
+   b) Use `<br />` to separate paragraphs visually.
+
+9) Add the second paragraph explaining coding and holistic development:
+   a) Continue highlighting keywords with `<b class="text-warning">`.
+
+10) Add a button at the end:
+    a) Use `<button class="btn btn-outline-warning">Learn More</button>`
+       - Bootstrap outline warning style gives a yellow border and text.
+
+11) Close all tags properly:
+    a) Close columns, row, container, `</body>`, and `</html>`.
+-->

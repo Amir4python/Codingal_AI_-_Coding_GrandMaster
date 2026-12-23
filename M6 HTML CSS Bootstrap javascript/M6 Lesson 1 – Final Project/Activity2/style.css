@@ -1,0 +1,89 @@
+/*
+1) Enable smooth scrolling for the full page:
+   a) Use `scroll-behavior: smooth;` on the `html` selector.
+
+2) Style the `body`:
+   a) Set a dark background color using `background: #252525;`
+   b) Set the default font to "Baloo Tamma 2" with a fallback `cursive`.
+
+3) Style the main heading class `.m-heading`:
+   a) Use "Roboto Slab" with a fallback `serif` for headings.
+
+4) Create a utility class `.text-white`:
+   a) Set text color to white using `color: white;`
+
+5) Style the hero/main container `.main-container`:
+   a) Set height to full viewport using `height: 100vh;`
+   b) Use flexbox to center content:
+      - `display: flex;`
+      - `flex-direction: column;`
+      - `justify-content: center;`
+      - `align-items: center;`
+   c) Add a background image using `background-image: url(''https://github.com/harshacc031-dot/img/blob/main/1.png?raw=true')`
+   d) Keep the background fixed while scrolling using `background-attachment: fixed;`
+   e) Make image cover the entire container using `background-size: cover;`
+
+6) Style `.main_row` (main row alignment):
+   a) Use flexbox to align items in the center:
+      - `display: flex;`
+      - `justify-content: center;`
+      - `align-items: center;`
+
+7) Style heading inside `.main_row`:
+   a) Set large font size for `<h1>` using `font-size: 5rem;`
+
+8) Style image inside `.main_row`:
+   a) Keep width automatic using `width: auto;`
+   b) Set image height to full viewport using `height: 100vh;`
+*/
+
+html {
+   scroll-behavior: smooth;
+}
+
+body {
+   background: #252525;
+   font-family: "Baloo Tamma 2", cursive;
+}
+
+/* Main Heading Font */
+.m-heading {
+   font-family: "Roboto Slab", serif;
+}
+
+.text-white {
+   color: white;
+}
+
+/* Main Container height*/
+.main-container {
+   height: 100vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   background-image: url('https://github.com/harshacc031-dot/img/blob/main/1.png?raw=true');
+   background-attachment: fixed;
+   background-size: cover;
+}
+
+/* Aligning items in main row */
+.main_row {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+}
+
+/* Changing Name Font sixe */
+.main_row h1 {
+   font-size: 5rem;
+
+}
+
+/* Making the main image the size of the screen */
+.main_row img {
+   width: auto;
+   height: 100vh;
+
+}

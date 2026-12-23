@@ -1,0 +1,57 @@
+/*
+1) Style the `<body>`:
+   a) Remove default spacing using `margin: 0;`
+   b) Set the main font to "Baloo Tamma 2" with a fallback `sans-serif`.
+   c) Set the background color to white using `background: #fff;`
+
+2) Style the navigation bar container `.navigation`:
+   a) Set a dark background using `background: #222;`
+   b) Add a top border using `border-top: 2px solid #f2a900;`
+      - This creates a highlight line in Codingal orange.
+   c) Add spacing inside the navbar using `padding: 12px 40px`
+      - Use `!important` so it overrides Bootstrap spacing if needed.
+
+3) Style the logo image `.brand-logo`:
+   a) Set a fixed height using `height: 26px;`
+   b) Keep width automatic using `width: auto;`
+      - This maintains the image aspect ratio.
+
+4) Style navigation links `.navigation-link`:
+   a) Remove underline using `text-decoration: none;`
+   b) Set text size using `font-size: 14px;`
+   c) Set font thickness using `font-weight: 500;`
+   d) Force link color to white using `color: #fff !important;`
+
+5) Add hover effect for links `.navigation-link:hover`:
+   a) Change link color to orange using `color: #f2a900 !important;`
+*/
+body {
+    margin: 0;
+    font-family: "Baloo Tamma 2", sans-serif;
+    background: #fff;
+}
+
+/* Full width navbar */
+.navigation {
+    background: #222;
+    border-top: 2px solid #f2a900;
+    padding: 12px 40px !important;
+}
+
+/* Logo */
+.brand-logo {
+    height: 26px;
+    width: auto;
+}
+
+/* Links */
+.navigation-link {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff !important;
+}
+
+.navigation-link:hover {
+    color: #f2a900 !important;
+}
